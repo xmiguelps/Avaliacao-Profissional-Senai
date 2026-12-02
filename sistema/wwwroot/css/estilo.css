@@ -1,0 +1,83 @@
+/* Estilos complementares ao Bootstrap - Clínica Veterinária */
+
+body {
+    background-color: #f5f7f8;
+}
+
+/* ---------- Login ---------- */
+.bloco-login {
+    max-width: 400px;
+    margin: 12vh auto 0 auto;
+}
+
+/* ---------- Barra superior ---------- */
+.barra-superior {
+    background-color: #0f6b6b;
+}
+
+.barra-superior .navbar-brand {
+    font-weight: 600;
+}
+
+/* ---------- Acessos da tela principal ---------- */
+.grade-acessos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.cartao-acesso {
+    display: block;
+    padding: 2rem 1rem;
+    text-align: center;
+    text-decoration: none;
+    color: #0f6b6b;
+    background-color: #ffffff;
+    border: 1px solid #d6dde0;
+    border-radius: 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.cartao-acesso:hover {
+    background-color: #e6f2f2;
+    color: #0b5252;
+}
+
+/* ---------- Formulários ---------- */
+.formulario-linha {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* ---------- Tabelas ---------- */
+.tabela-rolagem {
+    overflow-x: auto;
+}
+
+.tabela-rolagem th,
+.tabela-rolagem td {
+    padding: 0.6rem 0.75rem;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+/* CPF criptografado: limita a largura para não distorcer a tabela */
+.coluna-cpf {
+    max-width: 150px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Campo de data lado a lado com o botão Salvar */
+.celula-data {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.celula-data input {
+    min-width: 150px;
+}
